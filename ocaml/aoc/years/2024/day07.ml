@@ -67,6 +67,7 @@ let rec pow10 n =
   if n < 0 then invalid_arg "pow10: negative exponent"
   else if n = 0 then 1
   else 10 * pow10 (n - 1)
+  
 let concatenate left right = 
   let offset = List.length (digits right) in
   (left * (pow10 offset)) + right
