@@ -11,7 +11,7 @@ let resolve barcode pattern_size =
   let puzzle = make_puzzle barcode in
 
   (*
-  * try resolve instruction : resolving one instructions unlocks 
+  * try resolve instructions: resolving one instruction unlocks 
   * a part of the puzzle, restart resolution on updated puzzle. 
   * In case of conflict, resolution is imposible
   *)
